@@ -1,0 +1,98 @@
+
+========================================================================
+  ITERATED PRISONER'S DILEMMA TOURNAMENT
+  10 strategies | 1000 rounds per matchup | 55 matchups
+========================================================================
+
+FINAL STANDINGS
+--------------------------------------------------
+Rank  Strategy               Total Score
+--------------------------------------------------
+1     Adaptive                    30,849 <-- WINNER
+2     Gradual                     30,509
+3     Generous TFT                29,967
+4     Tit-for-Tat                 29,707
+5     Pavlov                      28,702
+6     Grim Trigger                27,000
+7     Always Cooperate            25,473
+8     Suspicious TFT              22,723
+9     Random                      20,201
+10    Always Defect               19,924
+
+HEAD-TO-HEAD SCORES (row vs column)
+------------------------------------------------------------------------------------------------------------------------------------
+                       Tit-for-Ta Grim Trigg     Pavlov     Random Always Def Always Coo Suspicious Generous T    Gradual   Adaptive
+           Tit-for-Tat      3,000      3,000      3,000      2,217        999      3,000      2,500      3,000      3,000      2,991
+          Grim Trigger      3,000      3,000      3,000      2,939        999      3,000      1,003      3,000      3,000      1,059
+                Pavlov      3,000      3,000      3,000      2,219        500      3,000      1,998      3,000      3,000      2,985
+                Random      2,222        524      2,244      2,215        514      4,028      2,219      2,395      1,087        533
+         Always Defect      1,004      1,004      3,000      2,944      1,000      5,000      1,000      1,452      1,496      1,024
+      Always Cooperate      3,000      3,000      3,000      1,458          0      3,000      2,997      3,000      3,000         18
+        Suspicious TFT      2,500      1,003      2,003      2,219      1,000      3,002      1,000      3,002      3,001      2,993
+          Generous TFT      3,000      3,000      3,000      2,140        887      3,000      2,997      3,000      3,000      2,943
+               Gradual      3,000      3,000      3,000      2,687        876      3,000      2,996      3,000      3,000      2,950
+              Adaptive      2,991      1,004      3,000      2,933        994      4,988      2,988      2,963      3,000      2,994
+
+COOPERATION RATES
+--------------------------------------------------
+Strategy                 Coop Rate    Cooperations
+--------------------------------------------------
+Adaptive                     63.3%           6,966
+Gradual                      84.4%           9,279
+Generous TFT                 87.5%           9,626
+Tit-for-Tat                  81.7%           8,983
+Pavlov                       84.7%           9,322
+Grim Trigger                 63.7%           7,012
+Always Cooperate            100.0%          11,000
+Suspicious TFT               48.3%           5,310
+Random                       48.6%           5,341
+Always Defect                 0.0%               0
+
+MATCHUP DETAILS (selected highlights)
+------------------------------------------------------------------------
+  Always Defect vs Always Cooperate: 5,000 - 0  (diff 5,000)  [coop: 0% / 100%]
+  Always Cooperate vs Adaptive: 18 - 4,988  (diff 4,970)  [coop: 100% / 1%]
+  Random vs Always Cooperate: 4,028 - 1,458  (diff 2,570)  [coop: 49% / 100%]
+  Pavlov vs Always Defect: 500 - 3,000  (diff 2,500)  [coop: 50% / 0%]
+  Random vs Always Defect: 514 - 2,944  (diff 2,430)  [coop: 49% / 0%]
+  Grim Trigger vs Random: 2,939 - 524  (diff 2,415)  [coop: 0% / 49%]
+  Random vs Adaptive: 533 - 2,933  (diff 2,400)  [coop: 49% / 1%]
+  Random vs Gradual: 1,087 - 2,687  (diff 1,600)  [coop: 49% / 17%]
+  Always Defect vs Gradual: 1,496 - 876  (diff 620)  [coop: 0% / 12%]
+  Always Defect vs Generous TFT: 1,452 - 887  (diff 565)  [coop: 0% / 11%]
+  Random vs Generous TFT: 2,395 - 2,140  (diff 255)  [coop: 49% / 54%]
+  Grim Trigger vs Adaptive: 1,059 - 1,004  (diff 55)  [coop: 1% / 2%]
+  Gradual vs Adaptive: 2,950 - 3,000  (diff 50)  [coop: 99% / 98%]
+  Always Defect vs Adaptive: 1,024 - 994  (diff 30)  [coop: 0% / 1%]
+  Pavlov vs Random: 2,219 - 2,244  (diff 25)  [coop: 49% / 49%]
+
+STATISTICAL SUMMARY
+--------------------------------------------------
+  Average total score :   26,505.5
+  Highest score       :     30,849  (Adaptive)
+  Lowest score        :     19,924  (Always Defect)
+  Score spread        :     10,925
+  Winner's margin     :        340 over Gradual
+
+STRATEGY CLASSIFICATION
+--------------------------------------------------
+  'Nice' (>50% coop)  : Adaptive, Gradual, Generous TFT, Tit-for-Tat, Pavlov, Grim Trigger, Always Cooperate
+  'Mean' (<=50% coop) : Suspicious TFT, Random, Always Defect
+
+KEY INSIGHTS
+------------------------------------------------------------------------
+  1. Adaptive wins the tournament with 30,849 points.
+     Cooperation rate: 63.3%
+
+  2. Nice strategies avg score : 28,887
+     Mean strategies avg score : 20,949
+     --> Cooperative strategies outperform exploitative ones overall.
+
+  3. The tournament confirms Axelrod's classic findings: reciprocal,
+     forgiving strategies tend to thrive in iterated interactions.
+     Pure defection earns quick gains but loses in the long run
+     because it forfeits mutual-cooperation payoffs.
+
+========================================================================
+  END OF REPORT
+========================================================================
